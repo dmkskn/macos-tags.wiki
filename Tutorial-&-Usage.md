@@ -1,5 +1,3 @@
-# Tutorial & Usage
-
 Get files by tag name:
 
 ```python
